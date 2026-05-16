@@ -23,16 +23,6 @@
 - **No Installation Required**: The executable is completely self-contained
 - **Windows 10/11**: Required operating system
 
-### Directory Structure Created Automatically
-```
-UrTSkinSwapper/
-├── UrTSkinSwapper.exe          # Main executable
-├── config/                   # Settings and preferences
-├── logs/                     # Debug and application logs
-├── cache/                    # Parsed model and shader data
-├── exports/                  # UV exports and generated files
-└── Your PK3 Files/           # Place zUrT43_006.pk3 etc. here
-```
 
 ## Understanding the Interface
 
